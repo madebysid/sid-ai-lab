@@ -1,0 +1,66 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sid AI Lab | Siddharth Kumar · AI & Ecommerce</title>
+<meta name="description" content="Try Siddharth Kumar’s open-source business tools, simulate a board meeting and explore his work at Amazon and as a founder.">
+<link rel="stylesheet" href="studio.css">
+<script defer src="skyline.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="./"><svg viewBox="0 0 13 11" width="34" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 0h1v1H2zm8 0h1v1h-1zM3 1h1v1H3zm6 0h1v1H9zM2 3h2V2h5v1h2v1h1v1h1v4h-1V7h-1v2H2V7H1v2H0V5h1V4h1zm1 2v2h2V5zm5 0v2h2V5zM2 10h3v1H2zm6 0h3v1H8z"/></svg>Sid AI Lab</a>
+<a href="#projects">Projects</a><a href="https://sidailab.com/#blog" id="writing">Writing</a><a href="https://sidailab.com/#timeline" id="career">Experience</a>
+<a class="outline" href="https://github.com/madebysid/sid-ai-lab">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="hero">
+<canvas id="sky" aria-hidden="true" width="640" height="220"></canvas>
+<div class="wrap intro">
+<small><i></i> SIDDHARTH KUMAR &nbsp; / &nbsp; DUBAI</small>
+<h1>I build AI tools<br>for <em>business.</em></h1>
+<p>I’m Sid, a former Amazon operator and D2C founder. I build tools to help people test ideas and grow online stores.</p>
+<div class="row"><a class="primary" href="#projects">Explore projects ↓</a><button data-open="ask" class="outline">Ask Sid <span>↗</span></button></div>
+</div></section>
+<section class="wrap lab" id="projects">
+<div class="line"><h2>Projects</h2><input id="search" type="search" placeholder="Search projects" aria-label="Search projects"></div>
+<div id="cards"></div><p id="empty" hidden>No matching projects. Try “store” or “AI”.</p>
+</section>
+</main>
+<footer class="wrap"><b>Siddharth Kumar</b><a href="https://www.linkedin.com/in/sidkmr/">LinkedIn ↗</a><a href="https://sidailab.com/#contact">Get in touch ↗</a></footer>
+<dialog id="board">
+<button class="close" aria-label="Close">×</button>
+<small>01 / INTERACTIVE SIMULATION</small><h2>AI Boardroom</h2>
+<p>Test a launch in AED. The local simulation uses your numbers and business type. The pitch labels your memo.</p>
+<form id="pitch">
+<label>Business idea<textarea name="idea" maxlength="600" required>Launch a perfume subscription in Dubai</textarea></label>
+<div class="fields">
+<label>Business type<select name="kind"><option>Subscription</option><option>Retail</option><option>Software</option></select></label>
+<label>Launch budget<input name="budget" value="100000" min="1" required type="number"></label>
+<label>Price per sale<input name="price" value="200" min="0.01" step=".01" required type="number"></label>
+<label>Cost per sale<input name="cost" value="90" min="0" step=".01" required type="number"></label>
+<label>Monthly fixed costs<input name="fixed" value="12000" min="1" required type="number"></label>
+<label>Monthly sales (units)<input name="units" value="150" min="1" required type="number"></label>
+</div>
+<button class="primary">Run board meeting →</button>
+</form>
+<section id="memo" hidden><div class="output" aria-live="polite"></div>
+<form id="challenge"><label>Challenge the board<select name="scenario"><option value="base">Original assumptions</option><option value="demand">What if sales fall 30%?</option><option value="cost">What if unit costs rise 20%?</option><option value="price">Could we offer a 15% discount?</option></select></label><button class="outline">Recalculate</button></form>
+<button id="download" class="primary">Download memo ↓</button></section>
+</dialog>
+<dialog id="ask">
+<button class="close" aria-label="Close">×</button>
+<small>02 / PORTFOLIO SEARCH</small><h2>Ask Sid</h2>
+<p>Explore Sid’s career using facts from his portfolio.</p>
+<div class="row prompts"><button>Amazon results</button><button>Brands sold</button><button>AI projects</button><button>Education</button></div>
+<form id="query"><label>Your question<input name="question" placeholder="What did Sid build at Amazon?" maxlength="400" required></label><button class="primary">Ask →</button></form>
+<div class="output" aria-live="polite"></div>
+<a href="https://sidailab.com/" id="resume">Read the résumé ↗</a>
+</dialog>
+<template id="local"><div class="mode">Free local demo · No API key needed. <a href="https://github.com/madebysid/sid-ai-lab#local-llm">Run with a local LLM ↗</a></div></template>
+</body></html>
+
+
