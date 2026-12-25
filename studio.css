@@ -34,7 +34,7 @@ article{position:relative;border:1px solid var(--edge);background:#131422;paddin
 article:hover,article:focus-within{border-color:#77778a;transform:translateY(-3px)}
 article svg{flex:none;width:68px;background:var(--tile);border-radius:10px;padding:11px}
 article a:after{position:absolute;inset:0;content:""}
-article a:before{content:"???";position:absolute;right:22px;font-size:20px;color:#bebdd6}
+article a:before{content:"\2197" / "";position:absolute;right:22px;font-size:20px;color:#bebdd6}
 article small{color:var(--accent);font-size:11px}
 h3{font-size:25px;letter-spacing:-.8px;margin:2px 0 6px}
 article p{font-size:15px}
@@ -81,4 +81,5 @@ footer,.row{gap:10px;flex-wrap:wrap}
 button,.primary,.outline{padding:10px 12px;font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){article:hover{transform:none}article{transition:none}}
+
 
